@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+transformers
+numpy
+pandas
+lime
+scikit-learn
+python-multipart

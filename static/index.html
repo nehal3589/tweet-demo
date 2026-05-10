@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arabic Tweet Analyzer</title>
+
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Arabic Tweet Analyzer</h1>
+
+    <p class="subtitle">
+      Dialect, Hate Speech, and Topic Detection
+    </p>
+
+    <textarea
+      id="tweetInput"
+      placeholder="اكتب التغريدة هنا..."
+    ></textarea>
+
+    <button onclick="analyzeTweet()">
+      Analyze Tweet
+    </button>
+
+    <div id="loading" class="loading hidden">
+      Analyzing...
+    </div>
+
+    <div id="results" class="results hidden">
+
+      <h2>Prediction Results</h2>
+
+      <div class="cards">
+
+        <div class="card" id="dialectCard"></div>
+
+        <div class="card" id="hateCard"></div>
+
+        <div class="card" id="topicCard"></div>
+
+      </div>
+
+      <h2>Word-Level Explanation</h2>
+
+      <div id="explanations"></div>
+
+    </div>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+
+</body>
+</html>
